@@ -1,0 +1,17 @@
+
+mlflow:
+  port: 5000
+
+
+backend:
+  database: sqlite:///mlflow.db
+
+
+service:
+  type: ClusterIP
+  port: 5000
+
+
+artifactRoot: /mlflow/artifacts
+persistence:
+  enabled: false
